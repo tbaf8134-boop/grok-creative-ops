@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*_log.csv
+inventory_out/
+report.csv
+dup.csv
+*.zip
+.DS_Store

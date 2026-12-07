@@ -1,0 +1,2 @@
+Task_ID,Business_ID,Assigned_Agent,Objective,Input,Required_Output,Acceptance_Criteria,Priority,Status,Resource_Budget,Retry_Count,Approval_Required,Result_File,Claimed_At
+T-0001,PORTFOLIO,RESEARCH,"List license and commercial-use status of the models and assets planned for the illustration portfolio","MEMORY of known assets; public license pages","Market_Research/license_audit.csv (name,type,source_url,commercial_use,restrictions,notes)","Every item has a row and a source URL; unknowns are written as 'unknown'","P1",READY,"Web research only","0",No,,
